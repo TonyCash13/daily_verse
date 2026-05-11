@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#0D0D1A">
+
+    <!-- Header for medium/large -->
+    <LinearLayout
+        android:id="@+id/widget_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦"
+            android:textSize="12sp"
+            android:textColor="#6C63FF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DAILY VERSE"
+            android:textSize="9sp"
+            android:textColor="#9A9AB0"
+            android:letterSpacing="0.05"
+            android:layout_marginStart="4sp" />
+    </LinearLayout>
+
+    <!-- Verse Text -->
+    <TextView
+        android:id="@+id/widget_verse_text"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="\"Be still, and know that I am God.\""
+        android:textSize="14sp"
+        android:textColor="#E8E8F0"
+        android:lineSpacingExtra="4sp"
+        android:gravity="center"
+        android:maxLines="6"
+        android:ellipsize="end" />
+
+    <!-- Reference -->
+    <TextView
+        android:id="@+id/widget_reference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="— Psalm 46:10"
+        android:textSize="12sp"
+        android:textColor="#6C63FF"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+</LinearLayout>
